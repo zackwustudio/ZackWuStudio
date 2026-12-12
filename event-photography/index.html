@@ -620,6 +620,29 @@ ul{list-style:none}
   .art-body p{font-size:15px}
 }
 
+.hamburger span{pointer-events:none}
+
+/* ===== layout fixes 2026-12-12 (batched) ===== */
+/* 1. Homepage service cards: stop Chinese text breaking one-char-per-line on mobile */
+@media(max-width:900px){.services-grid{grid-template-columns:1fr 1fr!important}}
+@media(max-width:560px){.services-grid{grid-template-columns:1fr!important}}
+
+/* 2. Contact section had no side padding -> text flush to screen edge (desktop + mobile) */
+.contact{padding:96px 64px}
+@media(max-width:1024px){.contact{padding:80px 40px}}
+@media(max-width:768px){.contact{padding:56px 24px}}
+@media(max-width:768px){.contact .contact-grid{grid-template-columns:1fr!important;gap:36px}}
+
+/* 3. Homepage hero carousel: protect heads from cropping; match portrait ratio on mobile */
+.c-slide img{object-position:center 22%}
+@media(max-width:768px){.hero-carousel{aspect-ratio:4/5}}
+
+/* 4. Service-page banner: bias crop toward the top so faces aren't cut */
+.svc-banner img{object-position:center 28%}
+
+/* 5. A little more breathing room on the footer edges */
+@media(max-width:768px){.footer{padding:32px 24px}}
+
 .imgph{width:100%;aspect-ratio:3/2;background:linear-gradient(135deg,#1F4F70,#0D2030);display:block}
 .svc-banner{position:relative;width:100%;height:48vh;min-height:320px;max-height:520px;overflow:hidden}.svc-banner img{width:100%;height:100%;object-fit:cover;display:block}.svc-banner .imgph{width:100%;height:100%;aspect-ratio:auto}.svc-banner::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,32,48,.45),rgba(13,32,48,0) 55%)}@media(max-width:768px){.svc-banner{height:38vh;min-height:220px}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://www.zackwustudio.tw/"},{"@type":"ListItem","position":2,"name":"服務項目","item":"https://www.zackwustudio.tw/#services"},{"@type":"ListItem","position":3,"name":"企業活動","item":"https://www.zackwustudio.tw/event-photography/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"企業活動","provider":{"@type":"LocalBusiness","name":"查克影像設計 ZackStudio"},"areaServed":{"@type":"City","name":"台北市"}}</script>
@@ -650,7 +673,7 @@ ul{list-style:none}
   <a href="/#contact" class="m-link">聯繫我們</a>
   <div class="m-cta-wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="m-cta m-cta-line">立即預約（開啟 LINE）</a></div>
 </nav></div>
-<section class="svc-banner"><img src="/images/hero-event-photography.jpg" alt="企業活動 台北內湖商業攝影 ZackStudio"></section><section class="subhero"><p class="crumb"><a href="/">首頁</a> / <a href="/#services">服務項目</a> / 企業活動</p><h1>台北企業活動攝影｜記錄關鍵人物與品牌重要時刻</h1><p>專業企業活動攝影紀錄，涵蓋企業年會、記者會、頒獎典禮、展覽開幕與各類品牌活動。拍攝不只記錄流程，更著重主管、講者、來賓互動與現場氛圍，讓照片能延續運用於新聞稿、社群、內部溝通與品牌內容。</p></section>
+<section class="svc-banner"><img src="/images/hero-event-photography.jpg" alt="企業活動 台北內湖商業攝影 ZackStudio" style="object-position:center 82%"></section><section class="subhero"><p class="crumb"><a href="/">首頁</a> / <a href="/#services">服務項目</a> / 企業活動</p><h1>台北企業活動攝影｜記錄關鍵人物與品牌重要時刻</h1><p>專業企業活動攝影紀錄，涵蓋企業年會、記者會、頒獎典禮、展覽開幕與各類品牌活動。拍攝不只記錄流程，更著重主管、講者、來賓互動與現場氛圍，讓照片能延續運用於新聞稿、社群、內部溝通與品牌內容。</p></section>
 
 <section class="sec" style="background:var(--offwhite)"><div class="sec-hdr"><div><p class="eyebrow">// Plans</p><h2 class="sec-title">方案內容</h2></div></div><div class="plans"><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN A</div><h3>半日紀錄</h3><p class="plan-d">3 小時內活動攝影紀錄，適合中小型活動。</p><ul class="plan-li"><li>3小時內拍攝</li><li>全場重點紀錄</li><li>完整檔案後續交付</li></ul><div class="plan-price">4000/小時</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN B</div><h3>全日紀錄</h3><p class="plan-d">整日活動完整攝影紀錄，適合年會與大型會議。</p><ul class="plan-li"><li>10小時拍攝</li><li>整日隨行紀錄</li><li>來賓與講者特寫</li><li>活動花絮</li><li>完整精修交付</li></ul><div class="plan-price">3500/小時</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN C</div><h3>大型活動專案</h3><p class="plan-d">多機或多人團隊，適合記者會與大型場合。</p><ul class="plan-li"><li>多機同步拍攝</li><li>攝影團隊配置</li><li>新聞稿急件支援</li><li>多角度完整記錄</li></ul><div class="plan-price">依需求報價
 歡迎來訊告知需求與件數</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div></div><p class="plan-note">加價服務：當日出圖 +3,000/次</p></section>
@@ -669,8 +692,10 @@ ul{list-style:none}
 </footer>
 <script>
 (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.m-menu'),o=document.querySelector('.m-overlay');
-function t(){document.body.classList.toggle('m-open');}
-if(h)h.addEventListener('click',t);if(o)o.addEventListener('click',t);
+function set(on){if(h)h.classList.toggle('open',on);if(m)m.classList.toggle('open',on);if(o)o.classList.toggle('open',on);document.body.style.overflow=on?'hidden':'';}
+function toggle(){set(!(m&&m.classList.contains('open')));}
+if(h)h.addEventListener('click',toggle);if(o)o.addEventListener('click',function(){set(false);});
+document.querySelectorAll('.m-menu a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 document.querySelectorAll('.m-acc-btn').forEach(function(b){b.addEventListener('click',function(){b.closest('.m-acc').classList.toggle('open');});});
 })();
 </script>

@@ -620,6 +620,29 @@ ul{list-style:none}
   .art-body p{font-size:15px}
 }
 
+.hamburger span{pointer-events:none}
+
+/* ===== layout fixes 2026-12-12 (batched) ===== */
+/* 1. Homepage service cards: stop Chinese text breaking one-char-per-line on mobile */
+@media(max-width:900px){.services-grid{grid-template-columns:1fr 1fr!important}}
+@media(max-width:560px){.services-grid{grid-template-columns:1fr!important}}
+
+/* 2. Contact section had no side padding -> text flush to screen edge (desktop + mobile) */
+.contact{padding:96px 64px}
+@media(max-width:1024px){.contact{padding:80px 40px}}
+@media(max-width:768px){.contact{padding:56px 24px}}
+@media(max-width:768px){.contact .contact-grid{grid-template-columns:1fr!important;gap:36px}}
+
+/* 3. Homepage hero carousel: protect heads from cropping; match portrait ratio on mobile */
+.c-slide img{object-position:center 22%}
+@media(max-width:768px){.hero-carousel{aspect-ratio:4/5}}
+
+/* 4. Service-page banner: bias crop toward the top so faces aren't cut */
+.svc-banner img{object-position:center 28%}
+
+/* 5. A little more breathing room on the footer edges */
+@media(max-width:768px){.footer{padding:32px 24px}}
+
 .imgph{width:100%;aspect-ratio:3/2;background:linear-gradient(135deg,#1F4F70,#0D2030);display:block}
 .svc-banner{position:relative;width:100%;height:48vh;min-height:320px;max-height:520px;overflow:hidden}.svc-banner img{width:100%;height:100%;object-fit:cover;display:block}.svc-banner .imgph{width:100%;height:100%;aspect-ratio:auto}.svc-banner::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,32,48,.45),rgba(13,32,48,0) 55%)}@media(max-width:768px){.svc-banner{height:38vh;min-height:220px}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://www.zackwustudio.tw/"},{"@type":"ListItem","position":2,"name":"服務項目","item":"https://www.zackwustudio.tw/#services"},{"@type":"ListItem","position":3,"name":"商業人像","item":"https://www.zackwustudio.tw/commercial-portrait/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"商業人像","provider":{"@type":"LocalBusiness","name":"查克影像設計 ZackStudio"},"areaServed":{"@type":"City","name":"台北市"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"商業人像拍攝有包含妝髮造型嗎？","acceptedAnswer":{"@type":"Answer","text":"攝影費本身不包含妝髮造型，但可依拍攝需求協助安排合作的專業妝髮與造型團隊。若有多位拍攝對象或特殊造型需求，也可協助規劃人力與時間安排。"}},{"@type":"Question","name":"可以協助安排模特兒嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。我們可依品牌形象、產品定位、預算與使用需求協助專業 Casting，包含模特兒人選、費用及商業授權條件，讓拍攝與後續使用更完整。"}},{"@type":"Question","name":"商業攝影的影像使用授權怎麼計算？","acceptedAnswer":{"@type":"Answer","text":"一般會依實際使用範圍、媒體類型、地區、期間及是否涉及廣告投放等條件確認。若有大型廣告、戶外媒體、品牌 Campaign 或特殊授權需求，會於報價階段一併確認。"}},{"@type":"Question","name":"商業人像可以到公司或指定地點外拍嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。可至企業辦公室、飯店、店面、活動空間或其他指定地點拍攝，也可依需求協助場地勘查、燈光評估與拍攝時段建議。"}},{"@type":"Question","name":"商業人像攝影費用怎麼計算？","acceptedAnswer":{"@type":"Answer","text":"一般商業人像攝影為 NT$4,500／小時，基本拍攝 3 小時起。 若為大型廣告主視覺、複雜搭景、多場景拍攝或需要整合完整製作團隊，則會依專案內容另外報價。"}},{"@type":"Question","name":"拍攝費用包含修圖嗎？","acceptedAnswer":{"@type":"Answer","text":"交付照片皆包含基本色彩、曝光與亮度校正。 若需進階人物精修，如膚況、五官、服裝細節、髮絲、背景修整或廣告等級後製，費用約 NT$800～2,000／張，會依照片複雜程度與實際需求另行報價。"}},{"@type":"Question","name":"拍攝後會提供全部毛片嗎？","acceptedAnswer":{"@type":"Answer","text":"商業拍攝毛片的交付方式會依不同專案與使用需求確認。 若有全毛片需求，可於拍攝前提出，我們會於報價階段一併確認交付方式與範圍。"}},{"@type":"Question","name":"商業人像拍攝多久可以收到照片？","acceptedAnswer":{"@type":"Answer","text":"一般案件會依拍攝張數與後製需求安排交件時間，通常於拍攝完成後約 7～14 個工作天交付。 若有急件、新聞發布、廣告上線或指定交件日期，可於拍攝前提出，我們會依實際排程協助安排。"}},{"@type":"Question","name":"可以在攝影棚拍攝嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。可依品牌視覺需求安排專業攝影棚拍攝，也可至企業辦公室、飯店、店面或其他指定場地執行。 若有特殊場景、搭景或特定攝影棚需求，也可協助規劃與安排。"}},{"@type":"Question","name":"商業人像拍攝前需要準備什麼？","acceptedAnswer":{"@type":"Answer","text":"建議提前提供影像用途、品牌資料、參考照片、服裝方向、預計使用平台，以及希望呈現的形象與風格。 我們可於拍攝前協助確認視覺方向、燈光風格、構圖與拍攝內容，讓正式拍攝執行更有效率。"}},{"@type":"Question","name":"可以一次拍攝多套服裝或不同造型嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。可於預約的拍攝時數內安排多套服裝、不同背景、燈光與畫面風格。 若服裝或造型數量較多，建議拍攝前提供預計 Look 數量，我們可協助估算適合的拍攝時間與流程。"}},{"@type":"Question","name":"企業主管、藝人、KOL 或品牌代言人都可以拍攝嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。 拍攝對象包含企業主管、品牌創辦人、專業人士、藝人、KOL、品牌代言人及其他商業人物，可依不同身份、品牌定位與影像用途規劃適合的燈光、構圖及商業人像風格。"}}]}</script>
@@ -650,7 +673,7 @@ ul{list-style:none}
   <a href="/#contact" class="m-link">聯繫我們</a>
   <div class="m-cta-wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="m-cta m-cta-line">立即預約（開啟 LINE）</a></div>
 </nav></div>
-<section class="svc-banner"><img src="/images/hero-commercial-portrait.jpg" alt="商業人像 台北內湖商業攝影 ZackStudio"></section><section class="subhero"><p class="crumb"><a href="/">首頁</a> / <a href="/#services">服務項目</a> / 商業人像</p><h1>台北商業人像攝影｜讓人物成為品牌最有力的視覺</h1><p>專業商業人像攝影，服務品牌主理人、代言人、企業領袖、服飾型錄與平面廣告。從品牌定位、人物特質、視覺企劃、造型與場景設計到後期精修，讓影像不只呈現外表，更能傳遞角色、故事與品牌價值。</p></section>
+<section class="svc-banner"><img src="/images/hero-commercial-portrait.jpg" alt="商業人像 台北內湖商業攝影 ZackStudio" style="object-position:center 70%"></section><section class="subhero"><p class="crumb"><a href="/">首頁</a> / <a href="/#services">服務項目</a> / 商業人像</p><h1>台北商業人像攝影｜讓人物成為品牌最有力的視覺</h1><p>專業商業人像攝影，服務品牌主理人、代言人、企業領袖、服飾型錄與平面廣告。從品牌定位、人物特質、視覺企劃、造型與場景設計到後期精修，讓影像不只呈現外表，更能傳遞角色、故事與品牌價值。</p></section>
 
 <section class="sec" style="background:var(--offwhite)"><div class="sec-hdr"><div><p class="eyebrow">// Plans</p><h2 class="sec-title">方案內容</h2></div></div><div class="plans"><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN A</div><h3>商業人物・品牌形象</h3><p class="plan-d">為企業主管、品牌創辦人、經營者、專業人士、藝人、KOL、代言人等人物拍攝商業形象，依品牌定位與使用情境規劃燈光、構圖與視覺風格。適合官網、媒體專訪、品牌宣傳、社群、新聞稿及廣告素材使用。</p><ul class="plan-li"><li>起跳3小時</li><li>拍攝前需求與視覺方向確認</li><li>人物燈光與畫面風格規劃</li><li>棚拍或外景拍攝</li><li>姿勢、表情與構圖引導</li><li>交付照片基本色彩、曝光與亮度校正</li><li>進階人物精修另計</li></ul><div class="plan-price">4500/小時</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN B</div><h3>服飾・品牌型錄拍攝</h3><p class="plan-d">以服裝、配件、商品與人物為核心的商業拍攝，適合多套服飾快速換拍、Lookbook、電商、品牌型錄及社群素材製作。</p><ul class="plan-li"><li>起跳3小時</li><li>拍攝前版型與視覺需求確認</li><li>多套服裝／商品快速換拍</li><li>棚內燈光與畫面風格設定</li><li>依官網、電商、社群需求規劃構圖與比例</li><li>交付照片基本色彩、曝光與亮度校正</li><li>進階精修可依需求加購</li></ul><div class="plan-price">4500/小時</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN C</div><h3>廣告主視覺・整合製作專案</h3><p class="plan-d">適合需要完整前期規劃與製作執行的品牌 Campaign、廣告主視覺、新品上市及大型商業拍攝。依企劃、場景、團隊規模與後製需求整合執行。</p><ul class="plan-li"><li>前期需求與視覺企劃討論</li><li>Moodboard／主視覺方向規劃</li><li>攝影與燈光執行</li><li>多場景或特殊畫面規劃</li><li>妝髮、造型、模特兒及製作團隊整合</li><li>搭景、道具與特殊場地可另行規劃</li><li>後期精修與輸出規格依專案需求安排</li></ul><div class="plan-price">依需求報價
 歡迎來訊告知需求與件數</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div></div><p class="plan-note">以上攝影費以實際拍攝時數計算，基本拍攝 3 小時起。
@@ -672,8 +695,10 @@ ul{list-style:none}
 </footer>
 <script>
 (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.m-menu'),o=document.querySelector('.m-overlay');
-function t(){document.body.classList.toggle('m-open');}
-if(h)h.addEventListener('click',t);if(o)o.addEventListener('click',t);
+function set(on){if(h)h.classList.toggle('open',on);if(m)m.classList.toggle('open',on);if(o)o.classList.toggle('open',on);document.body.style.overflow=on?'hidden':'';}
+function toggle(){set(!(m&&m.classList.contains('open')));}
+if(h)h.addEventListener('click',toggle);if(o)o.addEventListener('click',function(){set(false);});
+document.querySelectorAll('.m-menu a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 document.querySelectorAll('.m-acc-btn').forEach(function(b){b.addEventListener('click',function(){b.closest('.m-acc').classList.toggle('open');});});
 })();
 </script>

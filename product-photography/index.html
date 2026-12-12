@@ -620,6 +620,29 @@ ul{list-style:none}
   .art-body p{font-size:15px}
 }
 
+.hamburger span{pointer-events:none}
+
+/* ===== layout fixes 2026-12-12 (batched) ===== */
+/* 1. Homepage service cards: stop Chinese text breaking one-char-per-line on mobile */
+@media(max-width:900px){.services-grid{grid-template-columns:1fr 1fr!important}}
+@media(max-width:560px){.services-grid{grid-template-columns:1fr!important}}
+
+/* 2. Contact section had no side padding -> text flush to screen edge (desktop + mobile) */
+.contact{padding:96px 64px}
+@media(max-width:1024px){.contact{padding:80px 40px}}
+@media(max-width:768px){.contact{padding:56px 24px}}
+@media(max-width:768px){.contact .contact-grid{grid-template-columns:1fr!important;gap:36px}}
+
+/* 3. Homepage hero carousel: protect heads from cropping; match portrait ratio on mobile */
+.c-slide img{object-position:center 22%}
+@media(max-width:768px){.hero-carousel{aspect-ratio:4/5}}
+
+/* 4. Service-page banner: bias crop toward the top so faces aren't cut */
+.svc-banner img{object-position:center 28%}
+
+/* 5. A little more breathing room on the footer edges */
+@media(max-width:768px){.footer{padding:32px 24px}}
+
 .imgph{width:100%;aspect-ratio:3/2;background:linear-gradient(135deg,#1F4F70,#0D2030);display:block}
 .svc-banner{position:relative;width:100%;height:48vh;min-height:320px;max-height:520px;overflow:hidden}.svc-banner img{width:100%;height:100%;object-fit:cover;display:block}.svc-banner .imgph{width:100%;height:100%;aspect-ratio:auto}.svc-banner::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,32,48,.45),rgba(13,32,48,0) 55%)}@media(max-width:768px){.svc-banner{height:38vh;min-height:220px}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://www.zackwustudio.tw/"},{"@type":"ListItem","position":2,"name":"服務項目","item":"https://www.zackwustudio.tw/#services"},{"@type":"ListItem","position":3,"name":"品牌商品","item":"https://www.zackwustudio.tw/product-photography/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"品牌商品","provider":{"@type":"LocalBusiness","name":"查克影像設計 ZackStudio"},"areaServed":{"@type":"City","name":"台北市"}}</script>
@@ -650,7 +673,7 @@ ul{list-style:none}
   <a href="/#contact" class="m-link">聯繫我們</a>
   <div class="m-cta-wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="m-cta m-cta-line">立即預約（開啟 LINE）</a></div>
 </nav></div>
-<section class="svc-banner"><img src="/images/home-cat-product.jpg" alt="品牌商品 台北內湖商業攝影 ZackStudio"></section><section class="subhero"><p class="crumb"><a href="/">首頁</a> / <a href="/#services">服務項目</a> / 品牌商品</p><h1>台北品牌商品攝影｜電商主圖與質感情境拍攝</h1><p>從商品定位、包裝材質、主打特色與實際銷售通路出發，規劃白底商品照、材質特寫與品牌情境影像。透過精準控光、道具設計與後期精修，讓商品照片融入品牌整體視覺，適用於電商、官網、型錄與社群。</p></section>
+<section class="svc-banner"><img src="/images/hero-product-photography.jpg" alt="品牌商品 台北內湖商業攝影 ZackStudio" style="object-position:center 40%"></section><section class="subhero"><p class="crumb"><a href="/">首頁</a> / <a href="/#services">服務項目</a> / 品牌商品</p><h1>台北品牌商品攝影｜電商主圖與質感情境拍攝</h1><p>從商品定位、包裝材質、主打特色與實際銷售通路出發，規劃白底商品照、材質特寫與品牌情境影像。透過精準控光、道具設計與後期精修，讓商品照片融入品牌整體視覺，適用於電商、官網、型錄與社群。</p></section>
 
 <section class="sec" style="background:var(--offwhite)"><div class="sec-hdr"><div><p class="eyebrow">// Plans</p><h2 class="sec-title">方案內容</h2></div></div><div class="plans"><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN A</div><h3>素底商品照</h3><p class="plan-d">電商規格商品攝影，適合官網、購物平台、型錄及大量商品素材建立。</p><ul class="plan-li"><li>3 小時起拍｜純色背景｜標準商品燈光｜多角度拍攝｜批次快速交付</li><li>商品去背精修可另外加購。</li></ul><div class="plan-price">4000/小時</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN B</div><h3>情境商品攝影</h3><p class="plan-d">以實際道具、材質、背景與燈光搭建商品情境，適合官網、品牌社群、廣告與形象素材。</p><ul class="plan-li"><li>3 小時起拍｜情境與道具搭配｜商品燈光設計｜品牌調性視覺｜多角度拍攝｜社群／官網規格輸出</li><li>特殊道具、場景製作與耗材依實際需求另計。</li></ul><div class="plan-price">4000/小時</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN C</div><h3>品牌視覺專案</h3><p class="plan-d">針對新品上市、Campaign 或整批商品規劃完整品牌視覺，從前期概念到拍攝與後製建立一致的品牌影像。</p><ul class="plan-li"><li>前期概念企劃｜Moodboard｜場景與道具規劃｜商品攝影｜系列視覺製作｜後製與品牌視覺整合</li><li>依商品數量、場景、美術製作及使用需求報價。</li></ul><div class="plan-price">依需求報價
 歡迎來訊告知需求與件數</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div><div class="plan"><div class="plan-ic"><svg class="ic" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h6l2-3h8l2 3h6v17H4z"/><circle cx="16" cy="17" r="5.5"/></svg></div><div class="plan-tag">// PLAN D</div><h3>AI 商品視覺延伸</h3><p class="plan-d">以實際商品攝影建立精準商品素材，再結合 AI 場景生成、商品合成與專業後製，延伸傳統實拍較難完成或製作成本較高的創意情境。適合單一商品、新品、官網主視覺、社群及數位廣告素材。</p><ul class="plan-li"><li>商品基礎攝影 2 小時｜去背精修 5 張｜AI 情境視覺 1 張｜風格與場景規劃｜AI 情境生成｜商品合成｜光影與色彩整合｜2 次局部微調｜常用比例輸出</li><li>拍攝角度可依商品需求安排正面、左右 45°、側面、俯視、低角度或細節。</li></ul><div class="plan-price">NT$13,000起／組</div><div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><a href="https://lin.ee/Us4b6h3" target="_blank" rel="noopener" class="btn-solid" style="flex:1;text-align:center;font-size:12px;padding:10px">立即預約</a><a href="/#contact" class="btn-line" style="flex:1;text-align:center;font-size:12px;padding:10px">填表諮詢</a></div></div></div><p class="plan-note">可依需求整合 素底商品照、情境攝影、AI 視覺、品牌 Campaign、批次商品拍攝與固定週期製作，依合作規模另行規劃。</p></section>
@@ -669,8 +692,10 @@ ul{list-style:none}
 </footer>
 <script>
 (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.m-menu'),o=document.querySelector('.m-overlay');
-function t(){document.body.classList.toggle('m-open');}
-if(h)h.addEventListener('click',t);if(o)o.addEventListener('click',t);
+function set(on){if(h)h.classList.toggle('open',on);if(m)m.classList.toggle('open',on);if(o)o.classList.toggle('open',on);document.body.style.overflow=on?'hidden':'';}
+function toggle(){set(!(m&&m.classList.contains('open')));}
+if(h)h.addEventListener('click',toggle);if(o)o.addEventListener('click',function(){set(false);});
+document.querySelectorAll('.m-menu a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 document.querySelectorAll('.m-acc-btn').forEach(function(b){b.addEventListener('click',function(){b.closest('.m-acc').classList.toggle('open');});});
 })();
 </script>

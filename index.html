@@ -620,6 +620,29 @@ ul{list-style:none}
   .art-body p{font-size:15px}
 }
 
+.hamburger span{pointer-events:none}
+
+/* ===== layout fixes 2026-12-12 (batched) ===== */
+/* 1. Homepage service cards: stop Chinese text breaking one-char-per-line on mobile */
+@media(max-width:900px){.services-grid{grid-template-columns:1fr 1fr!important}}
+@media(max-width:560px){.services-grid{grid-template-columns:1fr!important}}
+
+/* 2. Contact section had no side padding -> text flush to screen edge (desktop + mobile) */
+.contact{padding:96px 64px}
+@media(max-width:1024px){.contact{padding:80px 40px}}
+@media(max-width:768px){.contact{padding:56px 24px}}
+@media(max-width:768px){.contact .contact-grid{grid-template-columns:1fr!important;gap:36px}}
+
+/* 3. Homepage hero carousel: protect heads from cropping; match portrait ratio on mobile */
+.c-slide img{object-position:center 22%}
+@media(max-width:768px){.hero-carousel{aspect-ratio:4/5}}
+
+/* 4. Service-page banner: bias crop toward the top so faces aren't cut */
+.svc-banner img{object-position:center 28%}
+
+/* 5. A little more breathing room on the footer edges */
+@media(max-width:768px){.footer{padding:32px 24px}}
+
 .imgph{width:100%;aspect-ratio:3/2;background:linear-gradient(135deg,#1F4F70,#0D2030);display:block}
 .svc-banner{position:relative;width:100%;height:48vh;min-height:320px;max-height:520px;overflow:hidden}.svc-banner img{width:100%;height:100%;object-fit:cover;display:block}.svc-banner .imgph{width:100%;height:100%;aspect-ratio:auto}.svc-banner::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,32,48,.45),rgba(13,32,48,0) 55%)}@media(max-width:768px){.svc-banner{height:38vh;min-height:220px}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"查克影像設計 ZackStudio","description":"台北商業攝影師，為品牌、企業與專業人士，打造值得信任的形象","url":"https://www.zackwustudio.tw","telephone":"+886-989-379-098","email":"zackwustudio@gmail.com","address":{"@type":"PostalAddress","streetAddress":"內湖區內湖路一段91巷23弄2號4樓","addressLocality":"台北市","postalCode":"114","addressCountry":"TW"},"priceRange":"$$","sameAs":["https://www.instagram.com/zackwustudio/","https://www.facebook.com/ZackWuStudio"]}</script>
@@ -657,7 +680,7 @@ ul{list-style:none}
     <p class="hero-sub">企業／個人形象照・品牌商品・美食攝影・活動紀錄<br>讓每一格畫面，成為品牌最有力的視覺語言。</p>
     <div class="hero-acts"><a href="/portfolio/" class="btn-solid">查看作品集</a><a href="/#contact" class="btn-line">立即諮詢 →</a></div>
   </div>
-  <div class="hero-carousel"><div class="c-dots"><button class="c-dot on" aria-label="第1張"></button><button class="c-dot" aria-label="第2張"></button><button class="c-dot" aria-label="第3張"></button><button class="c-dot" aria-label="第4張"></button><button class="c-dot" aria-label="第5張"></button><button class="c-dot" aria-label="第6張"></button><button class="c-dot" aria-label="第7張"></button></div><div class="c-slide"><img src="/images/home-hero-01.jpg" alt="企業形象照"><span class="c-badge">企業形象照</span></div><div class="c-slide"><img src="/images/home-hero-02.jpg" alt="個人形象照" loading="lazy"><span class="c-badge">個人形象照</span></div><div class="c-slide"><img src="/images/home-hero-04.jpg" alt="品牌商品" loading="lazy"><span class="c-badge">品牌商品</span></div><div class="c-slide"><img src="/images/home-hero-05.jpg" alt="美食攝影" loading="lazy"><span class="c-badge">美食攝影</span></div><div class="c-slide"><img src="/images/home-hero-06.jpg" alt="室內空間" loading="lazy"><span class="c-badge">室內空間</span></div><div class="c-slide"><img src="/images/home-hero-11.jpg" alt="企業活動" loading="lazy"><span class="c-badge">企業活動</span></div><div class="c-slide"><img src="/images/home-hero-12.jpg" alt="商業人像" loading="lazy"><span class="c-badge">商業人像</span></div><button class="c-prev" aria-label="上一張">‹</button><button class="c-next" aria-label="下一張">›</button></div>
+  <div class="hero-carousel"><div class="c-dots"><button class="c-dot on" aria-label="第1張"></button><button class="c-dot" aria-label="第2張"></button><button class="c-dot" aria-label="第3張"></button><button class="c-dot" aria-label="第4張"></button><button class="c-dot" aria-label="第5張"></button><button class="c-dot" aria-label="第6張"></button><button class="c-dot" aria-label="第7張"></button><button class="c-dot" aria-label="第8張"></button><button class="c-dot" aria-label="第9張"></button><button class="c-dot" aria-label="第10張"></button><button class="c-dot" aria-label="第11張"></button><button class="c-dot" aria-label="第12張"></button></div><div class="c-slide"><img src="/images/home-hero-01-%E5%80%8B%E4%BA%BA%E5%BD%A2%E8%B1%A1.jpg" alt="個人形象"><span class="c-badge">個人形象</span></div><div class="c-slide"><img src="/images/home-hero-02-%E5%95%86%E5%93%81%E5%BD%A2%E8%B1%A1.jpg" alt="商品形象" loading="lazy"><span class="c-badge">商品形象</span></div><div class="c-slide"><img src="/images/home-hero-03-%E9%86%AB%E5%B8%AB%E5%BD%A2%E8%B1%A1.jpg" alt="醫師形象" loading="lazy"><span class="c-badge">醫師形象</span></div><div class="c-slide"><img src="/images/home-hero-04-%E5%93%81%E7%89%8C%E5%BD%A2%E8%B1%A1.jpg" alt="品牌形象" loading="lazy"><span class="c-badge">品牌形象</span></div><div class="c-slide"><img src="/images/home-hero-05-%E5%80%8B%E4%BA%BA%E5%BD%A2%E8%B1%A1.jpg" alt="個人形象" loading="lazy"><span class="c-badge">個人形象</span></div><div class="c-slide"><img src="/images/home-hero-06-%E7%BE%8E%E9%A3%9F%E6%94%9D%E5%BD%B1.jpg" alt="美食攝影" loading="lazy"><span class="c-badge">美食攝影</span></div><div class="c-slide"><img src="/images/home-hero-07-%E5%80%8B%E4%BA%BA%E5%BD%A2%E8%B1%A1.jpg" alt="個人形象" loading="lazy"><span class="c-badge">個人形象</span></div><div class="c-slide"><img src="/images/home-hero-08-%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80.jpg" alt="品牌代言" loading="lazy"><span class="c-badge">品牌代言</span></div><div class="c-slide"><img src="/images/home-hero-09-%E5%80%8B%E4%BA%BA%E5%BD%A2%E8%B1%A1.jpg" alt="個人形象" loading="lazy"><span class="c-badge">個人形象</span></div><div class="c-slide"><img src="/images/home-hero-10-%E5%80%8B%E4%BA%BA%E5%BD%A2%E8%B1%A1.jpg" alt="個人形象" loading="lazy"><span class="c-badge">個人形象</span></div><div class="c-slide"><img src="/images/home-hero-11-%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80.jpg" alt="品牌代言" loading="lazy"><span class="c-badge">品牌代言</span></div><div class="c-slide"><img src="/images/home-hero-12-%E4%BC%81%E6%A5%AD%E5%BD%A2%E8%B1%A1.jpg" alt="企業形象" loading="lazy"><span class="c-badge">企業形象</span></div><button class="c-prev" aria-label="上一張">‹</button><button class="c-next" aria-label="下一張">›</button></div>
 </section>
 <section class="stats-bar" style="display:grid;grid-template-columns:repeat(4,1fr);background:var(--blue);color:#fff"><div class="stat" style="padding:28px;text-align:center"><div class="stat-n" style="font-family:var(--serif);font-size:34px">300+</div><div class="stat-l" style="font-size:12px;color:rgba(255,255,255,.7)">服務企業客戶</div></div><div class="stat" style="padding:28px;text-align:center"><div class="stat-n" style="font-family:var(--serif);font-size:34px">11+</div><div class="stat-l" style="font-size:12px;color:rgba(255,255,255,.7)">年商業攝影經驗</div></div><div class="stat" style="padding:28px;text-align:center"><div class="stat-n" style="font-family:var(--serif);font-size:34px">2,000+</div><div class="stat-l" style="font-size:12px;color:rgba(255,255,255,.7)">完成拍攝案件</div></div><div class="stat" style="padding:28px;text-align:center"><div class="stat-n" style="font-family:var(--serif);font-size:34px">98%</div><div class="stat-l" style="font-size:12px;color:rgba(255,255,255,.7)">客戶好評回購率</div></div></section>
 <section class="sec about" id="about">
@@ -707,8 +730,10 @@ ul{list-style:none}
 </footer>
 <script>
 (function(){var h=document.querySelector('.hamburger'),m=document.querySelector('.m-menu'),o=document.querySelector('.m-overlay');
-function t(){document.body.classList.toggle('m-open');}
-if(h)h.addEventListener('click',t);if(o)o.addEventListener('click',t);
+function set(on){if(h)h.classList.toggle('open',on);if(m)m.classList.toggle('open',on);if(o)o.classList.toggle('open',on);document.body.style.overflow=on?'hidden':'';}
+function toggle(){set(!(m&&m.classList.contains('open')));}
+if(h)h.addEventListener('click',toggle);if(o)o.addEventListener('click',function(){set(false);});
+document.querySelectorAll('.m-menu a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 document.querySelectorAll('.m-acc-btn').forEach(function(b){b.addEventListener('click',function(){b.closest('.m-acc').classList.toggle('open');});});
 })();
 </script>
